@@ -8,15 +8,11 @@ draft = false
 
 +++
 
-{{% encart titre="Fiche de session" %}}
-
-**Date** 28 décembre 2025  
-**Durée** 30 minutes + 120 minutes  
-**Scènes** S4-S8  
-**Résumé précédent** Tecoztli est de retour dans sa ville, avec le poison destiné au hors la loi retranché.  
-**Objectifs** Continuer l’histoire pour se débloquer.
-
-{{% /encart %}}
+>**Date** 28 décembre 2025  
+>**Durée** 30 minutes + 120 minutes  
+>**Scènes** S4-S8  
+>**Résumé précédent** Tecoztli est de retour dans sa ville, avec le poison destiné au hors la loi retranché.  
+>**Objectifs** Continuer l’histoire pour se débloquer.
 
 (note : on est toujours dans [S4] A l’entrée de la ville des nains, en fin d’après-midi)
 

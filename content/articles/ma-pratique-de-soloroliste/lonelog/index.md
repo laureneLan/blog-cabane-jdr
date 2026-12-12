@@ -71,7 +71,6 @@ Cet article ne contient que le résumé des notations que je vais utiliser dans 
 
 ```
 === Campagne xxx ===  
-  
 Genre :  
 Cadre :  
 Inspiration :  
@@ -89,7 +88,6 @@ Notes :
 
 ```
 === Episode X ===   
-  
 Date :  
 Objectifs :  
 Durée :  

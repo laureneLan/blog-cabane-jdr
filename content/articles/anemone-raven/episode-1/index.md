@@ -9,11 +9,7 @@ draft = false
 
 JDR : [Village Witch](https://lovinpancake.itch.io/village-witch-traduction-fr)
 
-{{< figure src="mainaaa_photo-lifeofpix-mainaaaphoto-310315.jpg" alt="Moineau" caption="Moineau - [source](https://www.lifeofpix.com/photos/310315)" >}}
-
------
-
-{{< typewriter >}}
+---
 
 Ma très chère Suzanne,
 
@@ -45,5 +41,3 @@ Et j'espère de tout coeur que ton affectation te plaît et que tu t'y sens chez
 J'ai hâte d'avoir de tes nouvelles.
 
 A. 🐦‍⬛
-
-{{< /typewriter >}}

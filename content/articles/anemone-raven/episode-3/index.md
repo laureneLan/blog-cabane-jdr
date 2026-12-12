@@ -9,9 +9,7 @@ draft = false
 
 JDR : [Village Witch](https://lovinpancake.itch.io/village-witch-traduction-fr)
 
------
-
-{{< typewriter >}}
+---
 
 Ma chère Suzanne,
     
@@ -51,5 +49,3 @@ Est-ce que tu as fait quelque chose de nouveau et complètement inattendu depuis
 J'espère que tu te porte bien. 
 
 Ton amie, A. 🐦‍⬛
-
-{{< /typewriter >}}

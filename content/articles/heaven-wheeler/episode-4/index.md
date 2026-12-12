@@ -8,14 +8,10 @@ draft = false
 
 +++
 
-{{% encart titre="Fiche de session" %}}
-
-**Date** 23 mars 2025  
-**Durée** 90 minutes  
-**Scènes** S10  
-**Résumé précédent** Arrivée à Skolhub, début des cours
-
-{{% /encart %}}
+>**Date** 23 mars 2025  
+>**Durée** 90 minutes  
+>**Scènes** S10  
+>**Résumé précédent** Arrivée à Skolhub, début des cours
 
 Dernier jour de la semaine. Voilà 15 jours que les cours ont débuté. Je commence à avoir des habitudes. Me réveiller dans le dortoir. Petit-déjeuner dans la grande salle. Puis les cours. 
 

@@ -8,15 +8,11 @@ draft = false
 
 +++
 
-{{% encart titre="Fiche de session" %}}
-
-**Date** 24 aout 2025  
-**Durée** 120 minutes  
-**Scènes** S4  
-**Résumé précédent** Tecoztli a acheté du poison dans une auberge. Maintenant elle rentre dans sa ville.  
-**Objectifs** Utiliser le générateur de ville de Impitoyables Bourgades
-
-{{% /encart %}}
+>**Date** 24 aout 2025  
+>**Durée** 120 minutes  
+>**Scènes** S4  
+>**Résumé précédent** Tecoztli a acheté du poison dans une auberge. Maintenant elle rentre dans sa ville.  
+>**Objectif** Utiliser le générateur de ville de Impitoyables Bourgades
 
 (note : [S4] A l'entrée de la ville, en fin d'après-midi)
 

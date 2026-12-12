@@ -8,14 +8,10 @@ draft = false
 
 +++
 
-{{% encart titre="Fiche de session" %}}
-
-**Date** 19-08-2025  
-**Durée** 3 heures  
-**Scènes** S1-S3  
-**Objectifs** Reprendre le jdr solo
-
-{{% /encart %}}
+>**Date** 19-08-2025  
+>**Durée** 3 heures  
+>**Scènes** S1-S3  
+>**Objectifs** Reprendre le jdr solo
 
 [PJ: Tecoztli | diplomate naine | objectif : veut devenir une chef respectée]
 

@@ -9,9 +9,7 @@ draft = false
 
 JDR : [Village Witch](https://lovinpancake.itch.io/village-witch-traduction-fr)
 
------
-
-{{< typewriter >}}
+---
 
 Ma chère Suzanne,
 
@@ -96,5 +94,3 @@ J'espère que, où qu'elle soit dans le monde, elle continue à faire sourire so
 Tu me manques, j'ai hâte de te retrouver dans quelques temps, au début de l'été.
 
 Ton amie sincère, A. 🐦‍⬛
-
-{{< /typewriter >}}

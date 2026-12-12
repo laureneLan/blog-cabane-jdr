@@ -9,15 +9,11 @@ draft = false
 
 +++
 
-{{% encart titre="Fiche de session" %}}
-
-**Date** 06-04-2026  
-**Durée** 2h  
-**Scènes** S14–S17  
-**Objectifs** Débloquer l'histoire.  
-**Résumé précédent** Heaven assiste à un cours d'Astronomie, pendant lequel elle découvre un étrange indice à propos d'un chemin éprouvant interrompu. L'après-midi est consacré à un cours de potion contre la toux.
-
-{{% /encart %}}
+>**Date** 06-04-2026  
+>**Durée** 2h  
+>**Scènes** S14–S17  
+>**Objectifs** Débloquer l'histoire.  
+>**Résumé précédent** Heaven assiste à un cours d'Astronomie, pendant lequel elle découvre un étrange indice à propos d'un chemin éprouvant interrompu. L'après-midi est consacré à un cours de potion contre la toux.
 
 ? combien de jours après la scène précédente ?  
 -> d8: 7  
@@ -151,13 +147,13 @@ d: 1d20+esprit+magie / relance Enchantement - difficulté 10
 
 (note : je ne sais pas ce que Heaven va faire aujourd'hui ... )
 
-tbl :  
-> (1) étudier (bonus au prochain jet d'une matière) ?  
-> (2) aller à la bibliothèque pour continuer ses recherches sur les migrations des animaux magiques (étrange indice d'astronomie)  
-> (3) se balader dans le parc avec Feuille-au-vent  
-> (4) aller rendre visite au garde chasse centaure (et lui parler de ses recherches ?)  
-> (5) essayer de parler avec d'autres élèves  
-> (6) chercher à écouter les autres pour avoir une rumeur sur ce qui se passe d'intéressant dans l'école
+tbl :
+1. étudier (bonus au prochain jet d'une matière) ?  
+2. aller à la bibliothèque pour continuer ses recherches sur les migrations des animaux magiques (étrange indice d'astronomie)  
+3. se balader dans le parc avec Feuille-au-vent
+4. aller rendre visite au garde chasse centaure (et lui parler de ses recherches ?)  
+5. essayer de parler avec d'autres élèves  
+6. chercher à écouter les autres pour avoir une rumeur sur ce qui se passe d'intéressant dans l'école
 
 ---
 

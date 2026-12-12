@@ -9,9 +9,7 @@ draft = false
 
 JDR : [5 min en défunte compagnie](https://b0ng.itch.io/5-min-en-dfunte-compagnie)
 
------
-
-{{< typewriter >}}
+---
 
 Les yeux dans le vague, je touille distraitement mon café noir en écoutant mon client du jour. Certains n'attendent pas que je sois arrivé à mon bureau pour me solliciter. Ajouter un verrou n'aurait rien changé. Et pour cause : aucun verrou n'a jamais arrêté un fantôme.
 
@@ -26,5 +24,3 @@ La nuit tombe déjà et avec elle, la pluie. Au moins je ne verrais pas Bernie c
 Mes rêves m'emmènent sur un bateau, en pleine tempête. Je reconnais le marin de ce matin. Je me débat pour ne pas me noyer dans ses souvenirs. Je sens l'eau remplir mes poumons, quand un hurlement retentit dans mon appartement, me projetant dans le monde réel.
 
 Le soleil n'est pas encore levé qu'un client m'attend déjà.
-
-{{< /typewriter >}}

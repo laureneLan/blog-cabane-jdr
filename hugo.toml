@@ -14,7 +14,7 @@ buildFuture = false
 
 [pagination]
   disableAliases = false
-  pagerSize = 5
+  pagerSize = 10
   path = 'page'
 
 [taxonomies]
@@ -43,13 +43,13 @@ buildFuture = false
 
 [params]
   mainSections = ['articles']
-  showReadingTime = true
-  showWordCount = true
+  showReadingTime = false
+  showWordCount = false
   description = "Blog d'une solorôliste. Compte rendu de partie et explication de ma pratique." # dans la balise meta
   keywords = ['jeu de rôle', 'jeu de rôle solo', 'jdr', 'jdr solo', 'solotaisie', 'cr', 'compte rendu de partie']
   author = 'Lan'
   contact = 'cabanejdr+commentaires@gmail.com'
-  homeIntro = "Je suis une solorôliste minimaliste. Vous trouverez sur ce blog les notes prises pendant mes parties et des articles sur ma pratique."
+  homeIntro = "Je suis une solorôliste minimaliste et analogique. Vous trouverez sur ce blog les notes prises pendant mes parties et des articles sur ma pratique."
 
   [params.assets]
     favicon = 'images/favicon.ico'

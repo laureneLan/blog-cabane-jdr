@@ -9,24 +9,20 @@ draft = false
 
 +++
 
-{{% encart titre="Fiche de session" %}}
+>**Date** 1 mars 2026  
+>**Durée** 3h  
+>**Scènes** S9–S10  
+>**Objectifs** Reprendre la série. Faire une partie.  
+>**Résumé précédent** Tecoztli est de retour dans sa ville, avec le poison destiné au hors-la-loi retranché.
+>
+>**Fils narratifs**
+>- Devenir une bonne cheffe
+>- Que va faire le marchand louche ?
+>
+>**Horloges**
+>- Effet du poison : 0/4 jours
 
-**Date** 1 mars 2026  
-**Durée** 3h  
-**Scènes** S9–S10  
-**Objectifs** Reprendre la série. Faire une partie.  
-**Résumé précédent** Tecoztli est de retour dans sa ville, avec le poison destiné au hors-la-loi retranché.
-
-**Fils narratifs**
-
-- Devenir une bonne cheffe
-- Que va faire le marchand louche ?
-
-**Horloges**
-
-Effet du poison {{% pips total="4" rempli="0" unite="jours" %}}
-
-{{% /encart %}}
+---
 
 @Je rentre chez moi dormir
 
@@ -74,6 +70,7 @@ sujet de la rancoeur : j'ai été choisi pour être dans le conseil quartier et 
 -> météo : soleil et nuages
 
 ? Quelle est ma tâche prioritaire de la journée ?  
+tbl :  
 1. faire un compte rendu de mes actions de la veille (note : si ce n'est pas choisi, je considère que je l'ai fait sans que ma famille soit au courant)  
 2. assister à un conseil de clan  
 3. accomplir une mission pour ma famille  
