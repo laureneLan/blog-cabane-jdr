@@ -29,7 +29,7 @@ draft = false
 >**Système** : [Hitos](https://www.laloutreroliste.com/store/13-hitos)  
 >**Outils** : Dés, [Muses&Oracles](https://www.onirarts.com/Muses&Oracles/), [Plot engine](https://www.reddit.com/r/Solo_Roleplaying/comments/122zapr/d8_plot_enginetracker_experimenting_with/), Calendrier de [Oltrée](https://johndoe-rpg.com/catalogue/oltree/)  
 >**Date de début** : 2024-05-03  
->**Date de dernière mise à jour** : 2026-11-27  
+>**Date de dernière mise à jour** : 2026-11-29  
 >**Status** : en cours
 
 {{< figure src="sarspira-couverture.jpg" alt="Photo d'un chat blanc sur un mur qui regarde l'objectif." caption="[source](https://www.lifeofpix.com/photos/306086)" >}}
